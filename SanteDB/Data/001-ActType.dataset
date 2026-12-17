@@ -16,7 +16,7 @@
  - License for the specific language governing permissions and limitations under 
  - the License.
  -->
-<dataset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://santedb.org/data" id="Act Subtypes v3">
+<dataset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://santedb.org/data" id="Act Subtypes v3.0">
 	<update insertIfNotExists="true">
 		<CodeSystem xmlns="http://santedb.org/model">
 			<id>ED9742E5-FA5B-4644-9FB5-2F935ED08B1E</id>
@@ -25,6 +25,19 @@
 			<oid>2.16.840.1.113883.6.90</oid>
 			<authority>I10CM</authority>
 		</CodeSystem>
+	</update>
+	<update skipIfError="false" insertIfNotExists="true">
+		<ReferenceTerm xmlns="http://santedb.org/model">
+			<id>f79eaddb-50f9-4d07-b66e-6c5c06ae834b</id>
+			<mnemonic>281647001</mnemonic>
+			<codeSystem>b3030751-d4db-420b-b765-e837607820cd</codeSystem>
+			<name>
+				<id>629be340-fa31-11f1-a091-e39261907973</id>
+				<language>en</language>
+				<value>Adverse Reaction</value>
+				<source>f79eaddb-50f9-4d07-b66e-6c5c06ae834b</source>
+			</name>
+		</ReferenceTerm>
 	</update>
 	<update insertIfNotExists="true">
 		<ReferenceTerm xmlns="http://santedb.org/model">
@@ -60,12 +73,12 @@
 				<relationshipType>2c4dafc2-566a-41ae-9ebc-3097d7d22f4a</relationshipType>
 			</referenceTerm>
 			<referenceTerm>
-				<term>A1F8DA31-8F0D-40D4-9361-8E38FC64547C</term>
+				<term>f79eaddb-50f9-4d07-b66e-6c5c06ae834b</term>
 				<relationshipType>2c4dafc2-566a-41ae-9ebc-3097d7d22f4a</relationshipType>
 			</referenceTerm>
 			<name>
 				<language>en</language>
-				<value>Adverse event following procedure</value>
+				<value>Adverse Event/Reaction</value>
 			</name>
 		</Concept>
 	</update>
@@ -186,6 +199,45 @@
 			</name>
 		</Concept>
 	</update>
+	<update skipIfError="false" insertIfNotExists="true">
+		<Concept xmlns="http://santedb.org/model">
+			<id>b69084ed-2045-4fc8-9441-f6b92bf8511d</id>
+			<sequence xsi:nil="true" />
+			<mnemonic>ActType-AdverseEventFollowingInjection</mnemonic>
+			<statusConcept>c8064cbd-fa06-4530-b430-1a52f1530c27</statusConcept>
+			<conceptClass>0d6b3439-c9be-4480-af39-eeb457c052d0</conceptClass>
+			<name>
+				<id>89119934-fa31-11f1-82d2-f70cbb1ff2d1</id>
+				<source>b69084ed-2045-4fc8-9441-f6b92bf8511d</source>
+				<language>en</language>
+				<value>Adverse Reaction Following Injection of Substance</value>
+			</name>
+		</Concept>
+	</update>
+	
+	<update skipIfError="false" insertIfNotExists="true">
+		<ConceptReferenceTerm xmlns="http://santedb.org/model">
+			<id>89120bda-fa31-11f1-82d3-a73c55dd41d8</id>
+			<source>b69084ed-2045-4fc8-9441-f6b92bf8511d</source>
+			<term>66b1cd0b-33f6-4ba8-8ed2-76ae3c8fd647</term>
+			<relationshipType>2c4dafc2-566a-41ae-9ebc-3097d7d22f4a</relationshipType>
+		</ConceptReferenceTerm>
+	</update>
+
+	<update skipIfError="false" insertIfNotExists="true">
+		<ReferenceTerm xmlns="http://santedb.org/model">
+			<id>66b1cd0b-33f6-4ba8-8ed2-76ae3c8fd647</id>
+			<mnemonic>1155807002</mnemonic>
+			<codeSystem>b3030751-d4db-420b-b765-e837607820cd</codeSystem>
+			<name>
+				<id>890f92b0-fa31-11f1-82d1-f3c445e53266</id>
+				<language>en</language>
+				<value>Adverse Reaction Following Injection of Substance</value>
+				<source>66b1cd0b-33f6-4ba8-8ed2-76ae3c8fd647</source>
+			</name>
+		</ReferenceTerm>
+	</update>
+	
 	<update insertIfNotExists="true">
 		<ConceptSet xmlns="http://santedb.org/model">
 			<id>4BE73176-2531-41B8-8A68-2F9D41226A96</id>
@@ -210,6 +262,8 @@
 			<oid>1.3.6.1.4.1.33349.3.1.5.9.3.53</oid>
 			<url>http://santedb.org/conceptsets/contrib/AdverseEventCodes</url>
 			<concept>0744B6AD-BE39-4A08-B64D-F61CB8282267</concept>
+			<concept>b69084ed-2045-4fc8-9441-f6b92bf8511d</concept>
+
 		</ConceptSet>
 	</update>
 </dataset>
